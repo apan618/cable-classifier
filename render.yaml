@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: cable-classifier
+    runtime: python
+    buildCommand: pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu && pip install flask tqdm Pillow gunicorn
+    startCommand: gunicorn app_ml:app --bind 0.0.0.0:$PORT --workers 1 --timeout 120
+    plan: free

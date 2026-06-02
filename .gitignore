@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+dataset/
+models/
+best_model.pth
+model_meta.json
+data.db
+*.pth
